@@ -22,7 +22,7 @@ function Navbar() {
             <motion.div className="flex justify-center px-4" initial="hidden" animate="visible" variants={FadeAnimation}>
                 <motion.div className="w-full max-w-4xl bg-black/5 backdrop-blur-sm rounded-full px-6 py-3 flex items-center justify-between shadow-lg border border-gray-700" variants={{ hidden: { opacity: 0, scale: 0.98 }, visible: { opacity: 1, scale: 1, transition: { duration: 0.45 } } }}>
                 <a href="/" className="flex items-center gap-3">
-                        <img src="/logo.png" alt="Logo" className="h-12 w-12 rounded-full object-cover md:h-14 md:w-14"/>
+                        <img src="/logo/logo.png" alt="Logo" className="h-12 w-12 rounded-full object-cover md:h-14 md:w-14"/>
                     </a>
                     <nav className="hidden md:flex md:items-center text-white md:space-x-6 items-center justify-center">
                         {navLinks.map((link) => (
